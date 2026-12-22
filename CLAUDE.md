@@ -33,14 +33,6 @@ A fact that matters only for one module goes in that module's rule, not here. Ke
 
 User prefers **Thai** for conversational turns. Code, specs, commit messages, and technical docs remain in **English**.
 
-## When to consult the advisor
-
-When the `advisor` tool is available, call it at these three points:
-
-- **Before the real work starts**: after exploring the code, but before writing a plan or code.
-- **When stuck or about to change approach**: for example the same error keeps coming back, or a fix does not hold.
-- **Before saying the work is done**: after the work is saved (files written, changes committed).
-
 ## Governance
 
 - `.specify/memory/constitution.md` (**v2.1.0**) holds the **principles**: 10, of which 4 are NON-NEGOTIABLE — Data Privacy & Security, Test-First, Clean Architecture, PCI DSS — plus i18n, Inclusive UX, Perf & Observability, Reliability, Code Quality, Simplicity. Principle I requires **two-layer tenant isolation** (application + database) with a cross-tenant integration test. The **process** — lifecycle, reviews, merging — is not in the constitution; it lives in `docs/workflow.md` (D-018).
